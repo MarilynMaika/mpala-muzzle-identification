@@ -1,0 +1,12 @@
+# Google Colab already has most of these; install the rest with: pip install -r requirements.txt
+numpy
+pandas
+matplotlib
+opencv-python-headless
+pillow
+pyyaml
+tqdm
+torch
+torchvision
+roboflow        # Week 0 export, Week 2 Step 2 download
+ultralytics     # Week 2 Step 2 YOLO detector

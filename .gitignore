@@ -1,0 +1,38 @@
+# --- data: never commit images or packages (they live on Roboflow / Google Drive)
+*.zip
+rf_export/
+raw_muzzles/
+cow_images/
+lite/
+roi_300/
+yolo_muzzle/
+yolo_by_animal/
+yolo_runs/
+runs/
+*.jpg
+*.jpeg
+*.JPG
+*.HEIC
+*.heic
+# allow figures used in the reports
+!reports/figures/**
+
+# --- model weights
+*.pt
+*.pth
+*.onnx
+
+# --- secrets
+.env
+*.conf
+rclone.conf
+**/secrets*
+
+# --- Python / Jupyter / OS clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
