@@ -2,7 +2,7 @@
 
 Identifying individual cattle from photos of their **muzzle print**, the unique pattern of beads and ridges on the nose, which works like a human fingerprint. Photos were collected in the field at MPALA and annotated in Roboflow.
 
-**Course:** DSA4050 (FS26) · **Team:** Marilyn M. Sevidzem · `<Teammate name>`
+**Course:** DSA4050 (FS26) · **Team:** Marilyn M. Sevidzem · Kemo Dibassy
 
 > **Progress at a glance:** see the [progress table](#progress) below and the dated log in [`PROGRESS.md`](PROGRESS.md).
 
