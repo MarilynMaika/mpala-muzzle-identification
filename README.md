@@ -137,14 +137,6 @@ The split is fixed by `SEED = 42`, so re-running gives the same `splits.csv`. Se
 
 **Why Week 2 is split into several notebooks:** the full Week 2 pipeline takes about 1.5–2 hours on Colab, which often disconnects long sessions. Each notebook is a self-contained stage that saves its outputs to Google Drive, so a disconnect only affects one stage, and the next stage reads the saved outputs. The stages also need different resources: Step 1 needs no GPU, Step 2 needs a GPU and the Roboflow data, and Step 3 needs only the 300 × 300 crops.
 
-## Team contributions
 
-| Member | Main responsibilities |
-|---|---|
-| Marilyn M. Sevidzem | `<fill in: e.g. Roboflow export, EDA, preprocessing>` |
-| `<Teammate name>` | `<fill in: e.g. field capture, annotation, metadata>` |
 
-Detailed, dated contributions are in [`PROGRESS.md`](PROGRESS.md) and in the commit history.
 
-## Reference
-Islam et al. (2024), cattle muzzle identification (reference paper provided with the project brief). Used for the 3 × 3 sharpening baseline, the YOLOv5 muzzle-detection benchmark (mAP@0.5 = 0.99, mAP@0.5:0.95 = 0.82), and the triplet-loss design planned for Week 3.
