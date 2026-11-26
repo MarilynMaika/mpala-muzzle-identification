@@ -4,7 +4,6 @@ Identifying individual cattle from photos of their **muzzle print**, the unique 
 
 **Course:** DSA4050 (FS26) · **Team:** Marilyn M. Sevidzem · Kemo Dibassy
 
-> **Progress at a glance:** see the [progress table](#progress) below and the dated log in [`PROGRESS.md`](PROGRESS.md).
 
 ---
 
