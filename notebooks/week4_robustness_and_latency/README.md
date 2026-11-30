@@ -1,10 +1,5 @@
 # MPALA Week 4 (Student A): Robustness to Lossy JPEG Compression
 
-**Course:** DSA4050A — Deep Learning for Computer Vision
-**Project:** MPALA (Muzzle Pattern Analysis & Livestock Authentication)
-**Environment:** Google Colab (NVIDIA Tesla T4, PyTorch 2.14) & Google Drive
-**Owner:** Student A (Week 4 task split: Student A = compression robustness; Student B = latency and t-SNE)
-
 ## 1. Objective
 
 Farmers in rural areas will often send muzzle photos over slow mobile networks, where images are heavily compressed. This experiment measures how much identification and verification accuracy is lost when photos are saved as lossy JPEGs at **100%, 50% and 25% quality** (Pillow encoder), as required by the Week 4 brief.
@@ -176,10 +171,4 @@ The classifier scores closed-set photos with its own outputs, so its `query_only
 - **Pillow only:** one encoder with 4:2:0 subsampling was used. Phone encoders and messaging apps (e.g. WhatsApp) may resize or apply different settings.
 - **One run per model:** each checkpoint was evaluated once, with no repeated seeds.
 
-## 9. Task Division (Week 4)
 
-| Student | Responsibility |
-|---|---|
-| **Student A** | JPEG compression experiments: `mpala_w4_jpeg.py`, notebook `04a_week4_jpeg_studentA.ipynb`, results, figures and this README |
-| Student B | CPU vs GPU latency benchmarking and t-SNE visualisation |
-| Both | Live demo notebook, final report and review of each other's pull requests |
