@@ -15,8 +15,8 @@ MyDrive/MPALA/
 │   ├── checkpoints/                     # models under test
 │   └── metrics/week3_ablation_results.csv
 └── MPALA_week4/
-    ├── 04a_week4_jpeg_studentA.ipynb    # Student A notebook (this experiment)
-    ├── README_week4_studentA.md         # this file
+    ├── 04_mpala_week4_jpeg.ipynb    # Student A notebook (this experiment)
+    ├
     ├── src/
     │   ├── mpala_w4_common.py           # JPEG transform, model list, shared helpers (shared file)
     │   └── mpala_w4_jpeg.py             # compression experiment, tables and plots (Student A)
