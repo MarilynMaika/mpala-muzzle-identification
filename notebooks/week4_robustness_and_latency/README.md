@@ -1,4 +1,4 @@
-# MPALA Week 4 (Student A): Robustness to Lossy JPEG Compression
+# MPALA Week 4: Robustness to Lossy JPEG Compression
 
 ## 1. Objective
 
