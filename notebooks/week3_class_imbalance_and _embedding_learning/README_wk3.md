@@ -243,10 +243,3 @@ Closed-set minority accuracy (cows with fewer than 5 fit images) is 100% for eve
 | JPEG-compression and latency tests | `best_wce_aug_model.pth` and `best_facenet_triplet.pth` (required models) |
 
 ---
-
-## 8. Task Division
-
-| Component | Student A | Student B |
-|---|---|---|
-| Week 3 (brief) | Weighted Cross-Entropy loss and class-weight vector | Heavy augmentation pipeline; Triplet Loss / FaceNet setup |
-| Optimisation pass (v2) | *to be filled in* | *to be filled in* |
